@@ -532,7 +532,6 @@ Run concurrency + correctness tests:
 ```
 ### Includes:
 
-- 200+ concurrent transfers
 - Balance integrity validation
 - Double-spend prevention checks
 ### 🧠 Design Philosophy
