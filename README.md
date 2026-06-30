@@ -530,10 +530,8 @@ Run concurrency + correctness tests:
 ```bash
 ./mvnw test
 ```
-### Includes:
-
-- Balance integrity validation
-- Double-spend prevention checks
+### Test Coverage (in progress): 
+Spring Boot application context tests verify the service wiring and configuration. Integration tests for ledger correctness and concurrent transfers are planned next using Testcontainers + PostgreSQL.
 ### 🧠 Design Philosophy
 
 #### PayCore is intentionally not feature-heavy.
